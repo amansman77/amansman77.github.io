@@ -71,7 +71,8 @@ description: "문제 정의부터 실험·제품화·운영까지 직접 맡는 
         <a href="#intro">소개</a>
         <a href="#shipped">출시작</a>
         <a href="#dandani">단단이</a>
-        <a href="#building">진행 중</a>
+        <a href="#building">키우는 것</a>
+        <a href="#running">운영 중</a>
         <a href="#how">작업 방식</a>
         <a href="#past">지난 프로젝트</a>
         <a href="#career">경력</a>
@@ -280,9 +281,22 @@ description: "문제 정의부터 실험·제품화·운영까지 직접 맡는 
     <section class="section" id="building" aria-labelledby="building-title">
       <div class="section-heading">
         <p class="eyebrow">Now</p>
-        <h2 id="building-title">지금 만들고 운영하는 것들</h2>
+        <h2 id="building-title">지금 키우는 것</h2>
       </div>
-      <div class="grid grid-three">
+      <div class="grid grid-two">
+        <article class="card compact-card wide">
+          <h3>크몽 서비스 · 소형 사이트 점검·정리·관리 7종</h3>
+          <p>크몽에서 판매 중인 서비스입니다. 전 과정을 서면(크몽 메시지)으로 진행하고, 수정·작성 초안과 리포트 문장은 AI 도구로 작성한 뒤 직접 확인해서 전달합니다.</p>
+          <ul class="link-list columns">
+            <li><a href="https://kmong.com/gig/893368" target="_blank" rel="noopener">홈페이지 문구 수정/이미지 수정 한 곳부터 ↗</a></li>
+            <li><a href="https://kmong.com/gig/886995" target="_blank" rel="noopener">소형 홈페이지 월 관리 - 가동 감시+월 리포트 ↗</a></li>
+            <li><a href="https://kmong.com/gig/704029" target="_blank" rel="noopener">제품 출시용 반응형 랜딩페이지 제작 ↗</a></li>
+            <li><a href="https://kmong.com/gig/870765" target="_blank" rel="noopener">주문 CSV 통합 및 중복과 누락 정리 ↗</a></li>
+            <li><a href="https://kmong.com/gig/900677" target="_blank" rel="noopener">엑셀/구글시트 표 정리 - 중복 제거와 열 분리 ↗</a></li>
+            <li><a href="https://kmong.com/gig/900687" target="_blank" rel="noopener">구글 GA4/서치콘솔 설치 가이드와 작동 확인 ↗</a></li>
+            <li><a href="https://kmong.com/gig/900707" target="_blank" rel="noopener">홈페이지 웹 접근성 점검 리포트(인증 대행 아님) ↗</a></li>
+          </ul>
+        </article>
         <article class="card compact-card">
           <h3>site-care · 소형 사이트 월 관리 도구</h3>
           <p>크몽 “소형 사이트 월 관리” 서비스를 위한 가동·만료 감시 도구입니다. 5분마다 사이트 응답을 점검하고 SSL·도메인 만료일을 매일 확인합니다. 장애나 만료 임박 시 알림을 보내고, 월간 HTML 리포트를 생성합니다.</p>
@@ -301,11 +315,44 @@ description: "문제 정의부터 실험·제품화·운영까지 직접 맡는 
           </ul>
           <ul class="chips"><li>Node.js</li><li>TypeScript</li><li>Apify SDK</li></ul>
         </article>
+      </div>
+    </section>
+
+    <section class="section" id="running" aria-labelledby="running-title">
+      <div class="section-heading">
+        <p class="eyebrow">Running</p>
+        <h2 id="running-title">만들어서 운영 중인 것들</h2>
+      </div>
+      <div class="grid grid-three">
         <article class="card compact-card">
           <h3>곳간지기 (Gokkan Keeper)</h3>
           <p>흩어진 계좌를 목적 단위의 “곳간”으로 묶어 자산 구조를 기록하고 이해할 수 있도록 돕는 도구입니다. 거래를 권하거나 매매 신호를 주거나 수익을 약속하지 않는다는 원칙을 지킵니다.</p>
           <ul class="chips"><li>React</li><li>Cloudflare Workers(Hono)</li><li>D1</li></ul>
           <div><a class="text-link" href="https://gokkan-keeper.yetimates.com" target="_blank" rel="noopener">열기 ↗</a></div>
+        </article>
+        <article class="card compact-card">
+          <h3>벗 (Buddy) · 감정 회복 AI 말벗</h3>
+          <p>나의 말과 감정을 기록하고 그 기록을 바탕으로 반응하는 한국어 중심 말벗 서비스입니다. 단단이·시간의 봉투·뜨읏용 대화 처리기를 담은 서버리스 API로 만들었습니다.</p>
+          <ul class="chips"><li>Cloudflare Workers</li><li>JavaScript</li><li>KV</li><li>LLM API</li></ul>
+          <div><a class="text-link" href="https://buddy.yetimates.com/" target="_blank" rel="noopener">열기 ↗</a></div>
+        </article>
+        <article class="card compact-card">
+          <h3>꿈에서 만난 그리움 한조각 · 웹툰 리더</h3>
+          <p>꿈속 시장에서 다시 만난 할머니와 손녀의 마지막 장보기를 68컷으로 읽는 감성 판타지 단편 웹툰의 웹 리더입니다. 배경음악과 함께 읽도록 오디오 Range 요청까지 직접 처리했습니다.</p>
+          <ul class="chips"><li>HTML/CSS/JS</li><li>Cloudflare Workers</li></ul>
+          <div><a class="text-link" href="https://webtoon.yetimates.com/" target="_blank" rel="noopener">열기 ↗</a></div>
+        </article>
+        <article class="card compact-card">
+          <h3>Grovia (그로비아) · 그로스 진단 서비스 사이트</h3>
+          <p>유입부터 가입, 첫 사용까지의 데이터를 연결해 성장을 막는 지점을 알려 주는 2주 그로스 진단과 맞춤 대시보드를 소개하고, 신청을 접수하는 사이트입니다.</p>
+          <ul class="chips"><li>Cloudflare Workers</li><li>D1</li><li>정적 페이지</li></ul>
+          <div><a class="text-link" href="https://grovia.yetimates.com/" target="_blank" rel="noopener">열기 ↗</a></div>
+        </article>
+        <article class="card compact-card">
+          <h3>뜨읏 (Tteut) · 살아낸 뜻을 나누는 플랫폼</h3>
+          <p>사전적 의미 옆에, 사람들이 실제 삶에서 그 단어를 어떻게 이해하고 살아냈는지를 기록하고 나누는 플랫폼입니다. 사전 정의는 국립국어원 표준국어대사전에서 가져옵니다.</p>
+          <ul class="chips"><li>Next.js</li><li>React</li><li>Cloudflare Workers</li><li>D1</li><li>Tailwind CSS</li></ul>
+          <div><a class="text-link" href="https://tteut.yetimates.com/" target="_blank" rel="noopener">열기 ↗</a></div>
         </article>
       </div>
     </section>
