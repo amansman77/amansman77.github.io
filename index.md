@@ -120,67 +120,67 @@ description: "문제 정의부터 실험·제품화·운영까지 직접 맡는 
         <h2 id="shipped-title">직접 만들어 스토어에 낸 것들</h2>
         <p>기획·개발·스토어 등록과 심사 대응까지 한 사람이 맡았습니다.</p>
       </div>
-      <div class="grid grid-two">
-        <article class="card product-card">
-          <div class="product-heading">
-            <img class="app-icon" src="assets/images/purrflow-icon.webp" alt="Purr Flow 아이콘" width="192" height="192" loading="lazy" decoding="async">
+      <div class="gp-stack">
+        <article class="gp gp-pf">
+          <div class="gp-text">
+            <p class="gp-badge">iOS App Store 판매 중 · v1.1.1</p>
+            <div class="gp-title">
+              <img class="gp-icon" src="assets/images/purrflow-icon.webp" alt="Purr Flow 아이콘" width="192" height="192" loading="lazy" decoding="async">
+              <h3>Purr Flow<span>Cat Yarn Puzzle</span></h3>
+            </div>
+            <p class="gp-lead">고양이 실뭉치를 컨베이어에 올려 그림을 완성하는, 편안한 퍼즐 게임.</p>
+            <ul class="gp-list">
+              <li>150개 퍼즐 레벨</li>
+              <li>완성한 그림을 카페 앨범에 모으고 다시 해 볼 수 있음</li>
+              <li>오프라인 동작, 계정·광고·분석 SDK 없음, App Store 개인정보 항목 “수집된 데이터 없음”</li>
+              <li>한국어·영어</li>
+            </ul>
+            <p><strong>플랫폼 현황</strong> · iOS(App Store) 판매 중 · Android는 Google Play 비공개 테스트 단계 · 웹 버전과 웹 게임 포털 입점 심사 진행.</p>
             <div>
-              <h3>Purr Flow: Cat Yarn Puzzle</h3>
-              <p class="badge">iOS App Store 판매 중 · v1.1.1</p>
+              <h4>만든 방식</h4>
+              <ul class="gp-chips">
+                <li>Phaser 4</li><li>TypeScript</li><li>Vite</li><li>Capacitor 8(iOS/Android)</li><li>Vitest</li><li>Playwright e2e</li>
+              </ul>
+            </div>
+            <p><strong>내가 맡은 일</strong> · 기획부터 개발, 스토어 등록·심사 대응, 출시 운영까지 전부.</p>
+            <div class="gp-actions">
+              <a class="gp-button" href="https://apps.apple.com/app/id6840313080" target="_blank" rel="noopener">App Store에서 보기 ↗</a>
+              <a class="gp-link" href="https://purr-flow.pages.dev" target="_blank" rel="noopener">웹에서 해 보기 ↗</a>
             </div>
           </div>
-          <p class="product-lead">고양이 실뭉치를 컨베이어에 올려 그림을 완성하는, 편안한 퍼즐 게임.</p>
-          <ul class="bullets">
-            <li>150개 퍼즐 레벨</li>
-            <li>완성한 그림을 카페 앨범에 모으고 다시 해 볼 수 있음</li>
-            <li>오프라인 동작, 계정·광고·분석 SDK 없음, App Store 개인정보 항목 “수집된 데이터 없음”</li>
-            <li>한국어·영어</li>
-          </ul>
-          <p><strong>플랫폼 현황</strong> · iOS(App Store) 판매 중 · Android는 Google Play 비공개 테스트 단계 · 웹 버전과 웹 게임 포털 입점 심사 진행.</p>
-          <div>
-            <h4>만든 방식</h4>
-            <ul class="chips">
-              <li>Phaser 4</li><li>TypeScript</li><li>Vite</li><li>Capacitor 8(iOS/Android)</li><li>Vitest</li><li>Playwright e2e</li>
-            </ul>
-          </div>
-          <p><strong>내가 맡은 일</strong> · 기획부터 개발, 스토어 등록·심사 대응, 출시 운영까지 전부.</p>
-          <div class="actions">
-            <a class="button" href="https://apps.apple.com/app/id6840313080" target="_blank" rel="noopener">App Store에서 보기 ↗</a>
-            <a class="text-link" href="https://purr-flow.pages.dev" target="_blank" rel="noopener">웹에서 해 보기 ↗</a>
-          </div>
-          <div class="screenshots" role="group" aria-label="Purr Flow 스크린샷" tabindex="0">
+          <div class="gp-phones" role="group" aria-label="Purr Flow 스크린샷">
             <img src="assets/images/purrflow-1.webp" alt="Purr Flow 한국어 스토어 화면: 첫 화면 소개" width="420" height="914" loading="lazy" decoding="async">
             <img src="assets/images/purrflow-2.webp" alt="Purr Flow 한국어 스토어 화면: 그림 완성 팝업과 편안한 퍼즐 150개 안내" width="420" height="914" loading="lazy" decoding="async">
             <img src="assets/images/purrflow-3.webp" alt="Purr Flow 한국어 스토어 화면: 완성한 그림을 모으는 앨범" width="420" height="914" loading="lazy" decoding="async">
           </div>
         </article>
 
-        <article class="card product-card">
-          <div class="product-heading">
-            <img class="app-icon" src="assets/images/petalchain-icon.webp" alt="Petalchain 아이콘" width="192" height="192" loading="lazy" decoding="async">
+        <article class="gp gp-pc">
+          <div class="gp-text">
+            <p class="gp-badge">iOS App Store 공개 · 2026.12</p>
+            <div class="gp-title">
+              <img class="gp-icon" src="assets/images/petalchain-icon.webp" alt="Petalchain 아이콘" width="192" height="192" loading="lazy" decoding="async">
+              <h3>Petalchain<span>Bloom Chain</span></h3>
+            </div>
+            <p class="gp-lead">한 번의 터치로 빛 구슬에 연쇄 개화를 일으키는 잔잔한 캐주얼 아케이드.</p>
+            <ul class="gp-list">
+              <li>꾹 눌러 조준하면 시간이 느려지고, 손을 떼면 빛의 씨앗이 심어져 닿은 구슬이 차례로 꽃이 됨</li>
+              <li>웨이브가 오르면 황금 구슬·위습·가시·소용돌이가 등장</li>
+              <li>한 판 1~3분, 세로·가로 지원</li>
+              <li>오프라인, 계정·광고·앱 내 구매 없음, 개인정보 항목 “수집된 데이터 없음”(iOS 1.0 기준)</li>
+            </ul>
             <div>
-              <h3>Petalchain: Bloom Chain</h3>
-              <p class="badge">iOS App Store 공개 · 2026.12</p>
+              <h4>만든 방식</h4>
+              <ul class="gp-chips">
+                <li>TypeScript</li><li>Vite</li><li>Canvas 2D(그림은 코드로 그림, 외부 에셋 없음)</li><li>Web Audio 합성 사운드</li><li>Capacitor 8</li><li>Vitest</li><li>Playwright e2e</li>
+              </ul>
+            </div>
+            <p><strong>내가 맡은 일</strong> · 기획·개발·스토어 등록 전부.</p>
+            <div class="gp-actions">
+              <a class="gp-button" href="https://apps.apple.com/app/id6843652082" target="_blank" rel="noopener">App Store에서 보기 ↗</a>
             </div>
           </div>
-          <p class="product-lead">한 번의 터치로 빛 구슬에 연쇄 개화를 일으키는 잔잔한 캐주얼 아케이드.</p>
-          <ul class="bullets">
-            <li>꾹 눌러 조준하면 시간이 느려지고, 손을 떼면 빛의 씨앗이 심어져 닿은 구슬이 차례로 꽃이 됨</li>
-            <li>웨이브가 오르면 황금 구슬·위습·가시·소용돌이가 등장</li>
-            <li>한 판 1~3분, 세로·가로 지원</li>
-            <li>오프라인, 계정·광고·앱 내 구매 없음, 개인정보 항목 “수집된 데이터 없음”(iOS 1.0 기준)</li>
-          </ul>
-          <div>
-            <h4>만든 방식</h4>
-            <ul class="chips">
-              <li>TypeScript</li><li>Vite</li><li>Canvas 2D(그림은 코드로 그림, 외부 에셋 없음)</li><li>Web Audio 합성 사운드</li><li>Capacitor 8</li><li>Vitest</li><li>Playwright e2e</li>
-            </ul>
-          </div>
-          <p><strong>내가 맡은 일</strong> · 기획·개발·스토어 등록 전부.</p>
-          <div class="actions">
-            <a class="button" href="https://apps.apple.com/app/id6843652082" target="_blank" rel="noopener">App Store에서 보기 ↗</a>
-          </div>
-          <div class="screenshots" role="group" aria-label="Petalchain 스크린샷" tabindex="0">
+          <div class="gp-phones" role="group" aria-label="Petalchain 스크린샷">
             <img src="assets/images/petalchain-1.webp" alt="Petalchain 앱 스토어 스크린샷: 첫 화면" width="420" height="914" loading="lazy" decoding="async">
             <img src="assets/images/petalchain-2.webp" alt="Petalchain 앱 스토어 스크린샷: 구슬이 차례로 꽃이 되는 연쇄 장면" width="420" height="914" loading="lazy" decoding="async">
             <img src="assets/images/petalchain-3.webp" alt="Petalchain 앱 스토어 스크린샷: 게임 오버 결산 화면" width="420" height="914" loading="lazy" decoding="async">
