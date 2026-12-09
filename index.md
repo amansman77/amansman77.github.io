@@ -1,14 +1,29 @@
 ---
 layout: null
-title: "황호성 · 비즈니스를 함께 만드는 개발자"
-description: "기획·개발·실험·운영까지 비즈니스 전체 흐름을 설계하는 개발자입니다. 대표 서비스인 단단이(Dandani)를 통해 감정 회복 챌린지를 실제 유저 트래픽과 실험으로 검증해 왔습니다."
+title: "황호성 · 비즈니스 전체 흐름을 설계하는 개발자"
+description: "문제 정의부터 실험·제품화·운영까지 직접 맡는 개발자 황호성입니다. 1인 스튜디오 yetimates의 출시작과 단단이 실험 기록을 소개합니다."
 ---
 
+{::nomarkdown}
+<!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <title>황호성 · 비즈니스를 함께 만드는 개발자</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>황호성 · 비즈니스 전체 흐름을 설계하는 개발자</title>
+  <meta name="description" content="문제 정의부터 실험·제품화·운영까지 직접 맡는 개발자 황호성입니다. 1인 스튜디오 yetimates의 출시작과 단단이 실험 기록을 소개합니다.">
+  <link rel="canonical" href="https://amansman77.github.io/">
+  <meta property="og:title" content="황호성 · 비즈니스 전체 흐름을 설계하는 개발자">
+  <meta property="og:description" content="문제 정의부터 실험·제품화·운영까지 직접 맡는 개발자 황호성입니다. 1인 스튜디오 yetimates의 출시작과 단단이 실험 기록을 소개합니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://amansman77.github.io/">
+  <meta property="og:image" content="https://amansman77.github.io/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23191f25'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='sans-serif' font-size='27' font-weight='700' fill='white'%3EHH%3C/text%3E%3C/svg%3E">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-0B1H02T38L"></script>
@@ -27,715 +42,611 @@ description: "기획·개발·실험·운영까지 비즈니스 전체 흐름을
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
     rel="stylesheet"
   />
-
-  <!-- Tailwind CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              50: '#f8fafc',
-              100: '#eff3f7',
-              200: '#dde4ec',
-              300: '#c2cfdd',
-              400: '#9dacbf',
-              500: '#748399',
-              600: '#566478',
-              700: '#414c5b',
-              800: '#2b333b',
-              900: '#191f25',
-            },
-            accent: {
-              50: '#fff8ee',
-              100: '#ffe9cc',
-              200: '#ffd19a',
-              300: '#ffb165',
-              400: '#ff8c33',
-              500: '#f66b0e',
-              600: '#d44f04',
-              700: '#a53b06',
-              800: '#7a2f0b',
-              900: '#5e260b',
-            },
-          },
-        }
-      }
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "황호성",
+      "url": "https://amansman77.github.io/",
+      "sameAs": [
+        "https://github.com/amansman77",
+        "https://www.linkedin.com/in/hosung-hwang-916046184/"
+      ]
     }
   </script>
 </head>
-
-<body class="bg-[#f5f5f5] text-brand-900 antialiased font-sans">
-<div class="min-h-screen flex flex-col">
-
-  <!-- Header -->
-  <header class="sticky top-0 z-30 border-b border-gray-200 bg-white/80 backdrop-blur">
-    <div class="max-w-6xl mx-auto px-5 md:px-6 py-4 flex items-center justify-between">
-      <!-- Logo / Name -->
-      <div class="flex items-center gap-3">
-        <div class="w-8 h-8 rounded-xl bg-brand-900 text-white flex items-center justify-center text-xs font-semibold tracking-[0.16em]">
-          HH
-        </div>
-        <div class="flex flex-col">
-          <span class="text-sm font-semibold tracking-tight">황호성</span>
-          <span class="text-[11px] text-gray-500 tracking-[0.16em] uppercase">
-            Product-minded Developer
-          </span>
-        </div>
-      </div>
-
-      <!-- Nav -->
-      <nav class="hidden md:flex items-center gap-7 text-[11px] font-medium tracking-[0.18em] uppercase text-gray-600">
-        <a href="#intro" class="hover:text-black transition">Intro</a>
-        <a href="#dandani" class="hover:text-black transition">Dandani</a>
-        <a href="#experiments" class="hover:text-black transition">Experiments</a>
-        <a href="#projects" class="hover:text-black transition">Projects</a>
-      </nav>
-
-      <!-- Right CTA -->
-      <div class="hidden md:flex items-center gap-3 text-[11px] tracking-[0.18em] uppercase">
-        <a
-          href="mailto:amansman77@gmail.com"
-          class="px-3 py-1.5 rounded-full border border-brand-900 text-brand-900 hover:bg-brand-900 hover:text-white transition text-[11px] font-medium"
-        >
-          Contact
-        </a>
-      </div>
-
-      <!-- Mobile menu (simple text) -->
-      <a
-        href="mailto:amansman77@gmail.com"
-        class="md:hidden text-[11px] tracking-[0.2em] uppercase border px-3 py-1.5 rounded-full"
-      >
-        Contact
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#intro">
+        <span class="brand-mark" aria-hidden="true">HH</span>
+        <span>
+          <strong>황호성</strong>
+          <span class="brand-caption">Product-minded Developer</span>
+        </span>
       </a>
+      <nav class="site-nav" aria-label="페이지 목차">
+        <a href="#intro">소개</a>
+        <a href="#shipped">출시작</a>
+        <a href="#dandani">단단이</a>
+        <a href="#building">진행 중</a>
+        <a href="#how">작업 방식</a>
+        <a href="#past">지난 프로젝트</a>
+        <a href="#career">경력</a>
+      </nav>
+      <a class="button contact" href="mailto:amansman77@gmail.com">Contact</a>
     </div>
   </header>
 
-  <!-- Main -->
-  <main class="flex-1">
-    <div class="max-w-6xl mx-auto px-5 md:px-6 pt-10 pb-16 space-y-14 md:space-y-16">
+  <main class="container main" id="main" tabindex="-1">
+    <section class="hero" id="intro" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <p class="eyebrow">비즈니스를 함께 만드는 개발자</p>
+        <h1 id="intro-title">기획·개발·실험·운영까지<br>
+          <mark>비즈니스 전체 흐름을 설계하는 개발자</mark>입니다.
+        </h1>
+        <p>문제 정의 → 실험 → 제품화 → 운영의 전 과정을 직접 설계하고 실행합니다. 2026년에는 1인 스튜디오 yetimates로 게임 2개와 앱 1개를 App Store에 냈고, 지금도 새 제품과 서비스를 만들며 실험하고 있습니다.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#shipped">출시작 보기</a>
+          <a class="button" href="https://dandani.yetimates.com/?utm_source=portfolio&amp;utm_medium=owned&amp;utm_campaign=portfolio_main" target="_blank" rel="noopener">단단이 바로 보기 ↗</a>
+        </div>
+      </div>
+      <div class="hero-details">
+        <div class="card profile-card">
+          <h2 class="eyebrow">About</h2>
+          <p><strong>이름</strong> · 황호성</p>
+          <!-- CONFIRM: 대표 확인 필요 -->
+          <p><strong>경력</strong> · {{ 'now' | date: '%Y' | minus: 2012 | plus: 1 }}년차 풀스택/백엔드 개발자</p>
+          <!-- CONFIRM: 대표 확인 필요 -->
+          <p><strong>현재</strong> · 하이파킹 MHP 책임연구원</p>
+          <p><strong>관심</strong> · 감정 회복, 언어, 실험 기반 제품, 게임</p>
+        </div>
+        <div class="card profile-card">
+          <h2 class="eyebrow">Links</h2>
+          <ul class="link-list">
+            <li><a href="https://github.com/amansman77" target="_blank" rel="noopener">GitHub · amansman77</a></li>
+            <li><a href="https://yeti.tistory.com" target="_blank" rel="noopener">Tech &amp; 기록 블로그</a></li>
+            <li><a href="https://www.linkedin.com/in/hosung-hwang-916046184/" target="_blank" rel="noopener">LinkedIn 프로필</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-      <!-- Intro / Hero -->
-      <section id="intro" class="grid gap-10 md:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] md:items-end">
-        <div class="space-y-5 max-w-3xl">
-          <p class="text-[11px] font-medium tracking-[0.22em] uppercase text-gray-500">
-            비즈니스를 함께 만드는 개발자
-          </p>
-          <h1 class="text-3xl md:text-[2.6rem] leading-tight font-semibold tracking-tight">
-            기획·개발·실험·운영까지<br class="hidden md:block" />
-            <span class="bg-accent-100 px-1.5 -mx-1.5 rounded-md">
-              비즈니스 전체 흐름을 설계하는 개발자
-            </span>
-            입니다.
-          </h1>
-          <p class="text-[15px] md:text-base text-gray-700 leading-relaxed">
-            저는 단순히 코드를 전달하는 사람이 아니라,<br class="hidden md:block" />
-            <span class="font-medium text-brand-800">
-              "문제 정의 → 실험 → 제품화 → 운영"의 전 과정을 스스로 설계하고 실행하는
-            </span>
-            사람입니다.
-            <br />
-            <span class="text-gray-600">
-              대표 서비스인 <strong>단단이(Dandani)</strong>를 통해,
-              감정 회복 챌린지를 실제 유저 트래픽과 실험으로 검증해 왔습니다.
-            </span>
-          </p>
+    <section class="section" id="shipped" aria-labelledby="shipped-title">
+      <div class="section-heading">
+        <p class="eyebrow">2026 · Shipped</p>
+        <h2 id="shipped-title">직접 만들어 스토어에 낸 것들</h2>
+        <p>기획·개발·스토어 등록과 심사 대응까지 한 사람이 맡았습니다.</p>
+      </div>
+      <div class="grid grid-two">
+        <article class="card product-card">
+          <div class="product-heading">
+            <img class="app-icon" src="assets/images/purrflow-icon.webp" alt="Purr Flow 아이콘" width="192" height="192" loading="lazy" decoding="async">
+            <div>
+              <h3>Purr Flow: Cat Yarn Puzzle</h3>
+              <p class="badge">iOS App Store 판매 중 · v1.1.1</p>
+            </div>
+          </div>
+          <p class="product-lead">고양이 실뭉치를 컨베이어에 올려 그림을 완성하는, 편안한 퍼즐 게임.</p>
+          <ul class="bullets">
+            <li>150개 퍼즐 레벨</li>
+            <li>완성한 그림을 카페 앨범에 모으고 다시 해 볼 수 있음</li>
+            <li>오프라인 동작, 계정·광고·분석 SDK 없음, App Store 개인정보 항목 “수집된 데이터 없음”</li>
+            <li>한국어·영어</li>
+          </ul>
+          <p><strong>플랫폼 현황</strong> · iOS(App Store) 판매 중 · Android는 Google Play 비공개 테스트 단계 · 웹 버전과 웹 게임 포털 입점 심사 진행.</p>
+          <div>
+            <h4>만든 방식</h4>
+            <ul class="chips">
+              <li>Phaser 4</li><li>TypeScript</li><li>Vite</li><li>Capacitor 8(iOS/Android)</li><li>Vitest</li><li>Playwright e2e</li>
+            </ul>
+          </div>
+          <p><strong>내가 맡은 일</strong> · 기획부터 개발, 스토어 등록·심사 대응, 출시 운영까지 전부.</p>
+          <div class="actions">
+            <a class="button" href="https://apps.apple.com/app/id6840313080" target="_blank" rel="noopener">App Store에서 보기 ↗</a>
+            <a class="text-link" href="https://purr-flow.pages.dev" target="_blank" rel="noopener">웹에서 해 보기 ↗</a>
+          </div>
+          <div class="screenshots" role="group" aria-label="Purr Flow 스크린샷" tabindex="0">
+            <img src="assets/images/purrflow-1.webp" alt="Purr Flow 한국어 스토어 화면: 첫 화면 소개" width="420" height="914" loading="lazy" decoding="async">
+            <img src="assets/images/purrflow-2.webp" alt="Purr Flow 한국어 스토어 화면: 그림 완성 팝업과 편안한 퍼즐 150개 안내" width="420" height="914" loading="lazy" decoding="async">
+            <img src="assets/images/purrflow-3.webp" alt="Purr Flow 한국어 스토어 화면: 완성한 그림을 모으는 앨범" width="420" height="914" loading="lazy" decoding="async">
+          </div>
+        </article>
 
-          <div class="flex flex-wrap gap-3 pt-2">
-            <a
-              href="https://dandani.yetimates.com/?utm_source=portfolio&utm_medium=owned&utm_campaign=portfolio_main"
-              target="_blank"
-              class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-900 text-white text-[12px] font-medium tracking-[0.16em] uppercase hover:bg-brand-800 transition"
-            >
-              단단이 바로 보기
-              <span class="text-xs">↗</span>
-            </a>
-            <a
-              href="#projects"
-              class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-gray-300 bg-white text-[12px] font-medium tracking-[0.16em] uppercase hover:border-brand-900 hover:text-brand-900 transition"
-            >
-              다른 프로젝트 보기
-            </a>
+        <article class="card product-card">
+          <div class="product-heading">
+            <img class="app-icon" src="assets/images/petalchain-icon.webp" alt="Petalchain 아이콘" width="192" height="192" loading="lazy" decoding="async">
+            <div>
+              <h3>Petalchain: Bloom Chain</h3>
+              <p class="badge">iOS App Store 공개 · 2026.12</p>
+            </div>
+          </div>
+          <p class="product-lead">한 번의 터치로 빛 구슬에 연쇄 개화를 일으키는 잔잔한 캐주얼 아케이드.</p>
+          <ul class="bullets">
+            <li>꾹 눌러 조준하면 시간이 느려지고, 손을 떼면 빛의 씨앗이 심어져 닿은 구슬이 차례로 꽃이 됨</li>
+            <li>웨이브가 오르면 황금 구슬·위습·가시·소용돌이가 등장</li>
+            <li>한 판 1~3분, 세로·가로 지원</li>
+            <li>오프라인, 계정·광고·앱 내 구매 없음, 개인정보 항목 “수집된 데이터 없음”(iOS 1.0 기준)</li>
+          </ul>
+          <div>
+            <h4>만든 방식</h4>
+            <ul class="chips">
+              <li>TypeScript</li><li>Vite</li><li>Canvas 2D(그림은 코드로 그림, 외부 에셋 없음)</li><li>Web Audio 합성 사운드</li><li>Capacitor 8</li><li>Vitest</li><li>Playwright e2e</li>
+            </ul>
+          </div>
+          <p><strong>내가 맡은 일</strong> · 기획·개발·스토어 등록 전부.</p>
+          <div class="actions">
+            <a class="button" href="https://apps.apple.com/app/id6843652082" target="_blank" rel="noopener">App Store에서 보기 ↗</a>
+          </div>
+          <div class="screenshots" role="group" aria-label="Petalchain 스크린샷" tabindex="0">
+            <img src="assets/images/petalchain-1.webp" alt="Petalchain 앱 스토어 스크린샷: 첫 화면" width="420" height="914" loading="lazy" decoding="async">
+            <img src="assets/images/petalchain-2.webp" alt="Petalchain 앱 스토어 스크린샷: 구슬이 차례로 꽃이 되는 연쇄 장면" width="420" height="914" loading="lazy" decoding="async">
+            <img src="assets/images/petalchain-3.webp" alt="Petalchain 앱 스토어 스크린샷: 게임 오버 결산 화면" width="420" height="914" loading="lazy" decoding="async">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="dandani" aria-labelledby="dandani-title">
+      <div class="section-heading">
+        <p class="eyebrow">대표 서비스</p>
+        <h2 id="dandani-title">단단이 (Dandani) · 하루 한 문장 되새기기</h2>
+      </div>
+      <article class="card featured">
+        <div class="product-card">
+          <div class="product-heading">
+            <img class="app-icon" src="assets/images/dandani-icon.webp" alt="단단이 아이콘" width="192" height="192" loading="lazy" decoding="async">
+            <p class="badge">iOS App Store 판매 중 (v1.0.2) · v1.1.0 준비 중 · Android 비공개 테스트</p>
+          </div>
+          <p class="product-lead">매일 아침, 나에게 필요한 문장 하나를 정하고 다시 읽으며 마음의 중심을 돌보는 서비스.</p>
+          <ol class="bullets">
+            <li>문장을 고르거나 직접 씁니다.</li>
+            <li>하루 한 번 되새기기를 남기면 그날이 <strong>누브</strong> 1개로 쌓입니다.</li>
+            <li>같은 문장을 3일 연속 되새기면 <strong>작심삼일</strong> 엽서를 발행합니다.</li>
+            <li>문장을 엽서로 만들어 간직하거나 이미지로 공유할 수 있습니다.</li>
+          </ol>
+          <p><strong>방향 전환</strong> · 처음(2025~2026 상반기)에는 30일 감정 회복 챌린지 서비스였고, 2026-08-28에 “하루 한 문장 되새기기”로 제품 방향을 바꿨습니다. App Store에 올라가 있는 v1.0.2는 전환 이전 버전이고, 전환한 버전(v1.1.0)은 출시 준비 중입니다.</p>
+          <p><strong>개인정보</strong> · 2026-12 개인정보 처리방침 개정으로 앱·웹의 서드파티 분석 도구를 제거했습니다. IP는 저장하지 않고, 앱 안에서 “내 데이터 삭제”를 할 수 있으며, 사용 이벤트는 1년 보관 후 정리합니다.</p>
+          <div>
+            <h3 class="detail-label">만든 방식</h3>
+            <ul class="chips">
+              <li>React</li><li>Material UI</li><li>Capacitor</li><li>Cloudflare Workers + D1(서버리스)</li><li>자체 이벤트 수집</li>
+            </ul>
+          </div>
+          <p><strong>내가 맡은 일</strong> · 기획·브랜드 톤·UX, 프런트엔드와 서버리스 백엔드 개발, 실험 설계·광고 집행·분석, 스토어 출시.</p>
+          <div class="actions">
+            <a class="button button-primary" href="https://dandani.yetimates.com/?utm_source=portfolio&amp;utm_medium=owned&amp;utm_campaign=portfolio_main" target="_blank" rel="noopener">단단이 열기 ↗</a>
+            <a class="text-link" href="https://apps.apple.com/app/id6758011523" target="_blank" rel="noopener">App Store ↗</a>
+            <a class="text-link" href="https://github.com/amansman77/dandani" target="_blank" rel="noopener">GitHub ↗</a>
           </div>
         </div>
+        <img class="featured-shot" src="assets/images/dandani-1.webp" alt="단단이 웹 앱의 하루 한 문장 되새기기 첫 화면" width="420" height="909" loading="lazy" decoding="async">
+      </article>
 
-        <!-- Hero Side: Quick Facts -->
-        <div class="space-y-4 md:justify-self-end">
-          <div class="bg-white border border-gray-200 rounded-2xl p-4 md:p-5 shadow-sm">
-            <p class="text-[11px] font-medium tracking-[0.2em] uppercase text-gray-500 mb-3">
-              About
-            </p>
-            <div class="space-y-2 text-[13px] text-gray-700">
-              <p><span class="font-semibold text-brand-900">이름</span> · 황호성</p>
-              <p><span class="font-semibold text-brand-900">경력</span> · {{ 'now' | date: '%Y' | minus: 2012 | plus: 1 }}년차 풀스택/백엔드 개발자</p>
-              <p><span class="font-semibold text-brand-900">현재</span> · 하이파킹 MHP 책임연구원</p>
-              <p><span class="font-semibold text-brand-900">관심</span> · 감정 회복, 언어, 실험 기반 제품</p>
-            </div>
-          </div>
-
-          <div class="bg-white border border-gray-200 rounded-2xl p-4 md:p-5 shadow-sm">
-            <p class="text-[11px] font-medium tracking-[0.2em] uppercase text-gray-500 mb-3">
-              Links
-            </p>
-            <div class="space-y-1.5 text-[13px]">
-              <a href="https://github.com/amansman77" target="_blank" class="block text-brand-800 hover:underline">
-                GitHub · amansman77
-              </a>
-              <a href="https://yeti.tistory.com" target="_blank" class="block text-brand-800 hover:underline">
-                Tech & 기록 블로그
-              </a>
-              <a href="https://www.linkedin.com/in/hosung-hwang-916046184/" target="_blank" class="block text-brand-800 hover:underline">
-                LinkedIn 프로필
-              </a>
-            </div>
-          </div>
+      <section class="experiments" id="experiments" aria-labelledby="experiments-title">
+        <div class="section-heading">
+          <h3 id="experiments-title">실험으로 만드는 비즈니스 · 다섯 번의 광고 실험</h3>
+          <p>광고 효율이 아니라, <strong>밖에서 처음 온 사람이 첫 핵심 행동까지 가는지</strong>를 반복해서 검증했습니다. 다섯 번 합쳐 약 ₩15,400을 썼습니다.</p>
+        </div>
+        <div class="grid grid-three">
+          <article class="card compact-card">
+            <p class="eyebrow">v1 · 2025.09.24</p>
+            <h4>챌린지 리텐션</h4>
+            <p class="metrics">조회 340 · 방문 37 · 지출 ₩4,183</p>
+            <p>광고일 DAU 최고 53 후 빠르게 하락했습니다. Day1은 6.3~7.1%였고, 리텐션 목표는 모두 미달했습니다.</p>
+            <p>결론은 “루틴 서비스가 아니라 1일 체험 서비스”였다는 것입니다.</p>
+          </article>
+          <article class="card compact-card">
+            <p class="eyebrow">v2 · 2025.11.25</p>
+            <h4>7-Day Recovery Loop</h4>
+            <p class="metrics">조회 278 · 방문 14 · 지출 ₩4,404</p>
+            <p>Instagram CTR 5.03%로 반응은 좋았지만 챌린지 선택·완료·재방문은 목표 미달이었습니다(Day2 4.2%).</p>
+            <p>가설을 기각했습니다. “공감만으로는 행동이 일어나지 않는다.”</p>
+          </article>
+          <article class="card compact-card">
+            <p class="eyebrow">v3 · 2026.01.23</p>
+            <h4>UX·감정 보상 검증</h4>
+            <p class="metrics">조회 295 · 지출 ₩4,388</p>
+            <p>신규 32명 중 챌린지 선택 1명, 완료 0명, 다른 날 재방문 0명이었습니다.</p>
+            <p>당시 데이터에 UTM이 남지 않아 광고 유입을 정확히 분리할 수 없었습니다(참고 코호트). 이후 UTM을 서버 데이터에 저장하도록 정비했습니다.</p>
+          </article>
+          <article class="card compact-card">
+            <p class="eyebrow">v4 · 2026.09.09~15</p>
+            <h4>문장 되새기기 출시 광고</h4>
+            <p class="metrics">조회 98 · 방문 8 · 지출 ₩818</p>
+            <p>식별된 신규 13명 중 문장 작성은 0건이었습니다. 6.5초 스플래시를 줄여 봤지만 주된 원인이 아니었습니다.</p>
+          </article>
+          <article class="card compact-card">
+            <h4 class="eyebrow">v5 · 2026.10.01~02</h4>
+            <p class="metrics">조회 243 · 방문 2 · 지출 ₩1,626</p>
+            <p>문장 작성은 0건이었습니다.</p>
+          </article>
+        </div>
+        <div class="card summary">
+          <h4>반복해서 보인 것</h4>
+          <ol class="bullets">
+            <li>광고는 사람을 데려옵니다(방문당 약 ₩102~315).</li>
+            <li>막히는 곳은 늘 도착 직후, 첫 선택 경험입니다.</li>
+            <li>그래서 다음 광고의 성공 기준을 클릭에서 <strong>첫 핵심 행동을 한 비율(Activation)</strong>로 바꿨습니다.</li>
+          </ol>
+          <p>2026-10-01 기준 문장을 작성한 34명 중 21명(61.8%)이 한 번 이상, 17명(50%)이 이틀 이상 되새겼습니다. 표본이 작고 테스트·봇 트래픽이 섞여 있을 수 있습니다.</p>
+          <p>제품 버전마다 Activation 정의가 달라 v1~v3와 v4~v5의 전환율을 직접 비교하지 않습니다.</p>
         </div>
       </section>
+    </section>
 
-      <!-- Dandani: 대표 서비스 -->
-      <section id="dandani" class="space-y-6">
-        <div class="flex items-center justify-between gap-4">
-          <div>
-            <p class="text-[11px] font-medium tracking-[0.22em] uppercase text-accent-600 mb-1">
-              대표 서비스
-            </p>
-            <h2 class="text-xl md:text-2xl font-semibold tracking-tight">
-              단단이 (Dandani) · 감정 회복 기반 30일 챌린지 서비스
-            </h2>
+    <section class="section" id="building" aria-labelledby="building-title">
+      <div class="section-heading">
+        <p class="eyebrow">Now</p>
+        <h2 id="building-title">지금 만들고 운영하는 것들</h2>
+      </div>
+      <div class="grid grid-three">
+        <article class="card compact-card">
+          <h3>site-care · 소형 사이트 월 관리 도구</h3>
+          <p>크몽 “소형 사이트 월 관리” 서비스를 위한 가동·만료 감시 도구입니다. 5분마다 사이트 응답을 점검하고 SSL·도메인 만료일을 매일 확인합니다. 장애나 만료 임박 시 알림을 보내고, 월간 HTML 리포트를 생성합니다.</p>
+          <p>현재 자체 시험 사이트 6개로 운영하며 점검 중입니다.</p>
+          <ul class="chips"><li>Cloudflare Workers + D1(TypeScript)</li></ul>
+        </article>
+        <article class="card compact-card">
+          <h3>Apify Actors · 데이터·웹 점검 도구 5종</h3>
+          <p>Apify Store에 게시한 Actor입니다.</p>
+          <ul class="link-list">
+            <li><a href="https://apify.com/yetimates/bulk-url-status-checker" target="_blank" rel="noopener">Bulk URL Status Checker</a></li>
+            <li><a href="https://apify.com/yetimates/bulk-lighthouse-audit" target="_blank" rel="noopener">Bulk Page Speed Audit (Lighthouse)</a></li>
+            <li><a href="https://apify.com/yetimates/dataset-merge-dedup" target="_blank" rel="noopener">Merge &amp; Dedup Datasets</a></li>
+            <li><a href="https://apify.com/yetimates/form-d-funding-feed" target="_blank" rel="noopener">Form D Filings Feed</a></li>
+            <li><a href="https://apify.com/yetimates/us-business-filings-feed" target="_blank" rel="noopener">US Business Filings Feed</a></li>
+          </ul>
+          <ul class="chips"><li>Node.js</li><li>TypeScript</li><li>Apify SDK</li></ul>
+        </article>
+        <article class="card compact-card">
+          <h3>곳간지기 (Gokkan Keeper)</h3>
+          <p>흩어진 계좌를 목적 단위의 “곳간”으로 묶어 자산 구조를 기록하고 이해할 수 있도록 돕는 도구입니다. 거래를 권하거나 매매 신호를 주거나 수익을 약속하지 않는다는 원칙을 지킵니다.</p>
+          <ul class="chips"><li>React</li><li>Cloudflare Workers(Hono)</li><li>D1</li></ul>
+          <div><a class="text-link" href="https://gokkan-keeper.yetimates.com" target="_blank" rel="noopener">열기 ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="section-heading">
+        <p class="eyebrow">How I work</p>
+        <h2 id="how-title">AI 에이전트 팀과 함께 운영하는 1인 스튜디오</h2>
+      </div>
+      <div class="card work-method">
+        <p>yetimates는 제가 혼자 운영하는 스튜디오지만, 기획·기술·출시·운영으로 역할을 나눈 AI 에이전트 팀과 함께 일합니다. 방향과 우선순위, 스토어 제출·배포·공개처럼 되돌리기 어려운 결정은 제가 승인합니다. 에이전트는 구현·검증·점검을 맡고 결과를 문서와 테스트로 남깁니다. 배포 대장과 마감 일정을 문서로 관리하고, “수집 데이터 없음”과 같은 앱별 개인정보·데이터 약속을 코드 변경 후에도 지킬 수 있도록 검증합니다.</p>
+      </div>
+    </section>
+
+    <section class="section" id="past" aria-labelledby="past-title">
+      <div class="section-heading">
+        <p class="eyebrow">Related Projects</p>
+        <h2 id="past-title">사이트·서비스 설계 샘플</h2>
+      </div>
+      <div class="grid grid-two">
+        <article class="card archive-card">
+          <div class="archive-heading">
+            <h3>
+              Mindful Motion · 프리미엄 요가 스튜디오 웹사이트
+            </h3>
+            <span class="badge">
+              Branding · 예약
+            </span>
           </div>
-          <span class="hidden sm:inline-flex px-3 py-1 rounded-full bg-accent-50 text-[11px] text-accent-700 tracking-[0.16em] uppercase border border-accent-100">
-            Experiment-driven Product
-          </span>
-        </div>
+          <div class="chips">
+            <span class="chip">Branding</span>
+            <span class="chip">예약</span>
+            <span class="chip">Tailwind</span>
+            <span class="chip">UI/UX</span>
+          </div>
+          <p>
+            오프라인 요가 스튜디오의 브랜드 이미지를 온라인으로 옮기고, 예약/문의까지 한 번에 연결되는
+            브랜딩 웹사이트를 설계했습니다.
+          </p>
+          <ul>
+            <li>· Tailwind 기반 디자인 시스템 · 반응형 웹 구현</li>
+            <li>· 예약 폼 → Discord Webhook 연동으로 실시간 알림</li>
+            <li>· 향후 다른 오프라인 비즈니스에도 재사용 가능한 템플릿 구조</li>
+          </ul>
+          <a href="https://yoga-class.yetimates.com/" target="_blank" rel="noopener" class="text-link">
+            사이트 열기 ↗
+          </a>
+        </article>
 
-        <div class="bg-white border border-gray-200 rounded-2xl p-5 md:p-6 shadow-sm grid gap-6 md:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]">
-          <!-- Left: Description -->
-          <div class="space-y-4 max-w-xl">
-            <p class="text-[15px] md:text-base text-gray-800 leading-relaxed">
-              <span class="font-semibold text-brand-900">단단이</span>는
-              <strong>"상황이 나를 흔들어도, 내가 중심을 잃지 않도록 돕는" 감정 회복 챌린지 서비스</strong>입니다.
-              사용자가 감정을 억누르지 않고 바라보며, 작은 실천을 반복할 수 있도록 설계했습니다.
+        <article class="card archive-card">
+          <div class="archive-heading">
+            <h3>
+              Church Site · 교회 커뮤니티 웹사이트
+            </h3>
+            <span class="badge">
+              커뮤니티 · 정보 구조
+            </span>
+          </div>
+          <div class="chips">
+            <span class="chip">커뮤니티</span>
+            <span class="chip">정보 구조 설계</span>
+            <span class="chip">Cloudflare Pages</span>
+          </div>
+          <p>
+            다양한 연령대가 사용하는 교회 웹사이트를, "정보 접근성을 최우선"으로 보는 관점에서 설계했습니다.
+          </p>
+          <ul>
+            <li>· 예배 시간, 설교 아카이브, 공지, 새가족 등록 플로우 설계</li>
+            <li>· 고연령층도 읽기 쉬운 타이포/레이아웃 적용</li>
+            <li>· Cloudflare Pages 기반 정적 배포 · 빠른 로딩 속도</li>
+          </ul>
+          <a href="https://church-site-sample.yetimates.com/" target="_blank" rel="noopener" class="text-link">
+            사이트 열기 ↗
+          </a>
+        </article>
+
+        <article class="card archive-card">
+          <div class="archive-heading">
+            <h3>
+              JAYURO · 교육/강사 매칭 플랫폼(MVP)
+            </h3>
+            <span class="badge">
+              Serverless · Matching
+            </span>
+          </div>
+          <div class="chips">
+            <span class="chip">Serverless</span>
+            <span class="chip">Matching</span>
+            <span class="chip">BFF</span>
+            <span class="chip">Flutter Web/App</span>
+          </div>
+          <p>
+            유학·입시·이민 아카데미를 연결하는 교육 매칭 플랫폼으로, MAU 100k를 목표로 한 엣지 기반 아키텍처를 설계했습니다.
+          </p>
+          <ul>
+            <li>· Cloudflare Workers + RDS MySQL + Hyperdrive 기반 BFF 설계</li>
+            <li>· Flutter Web/App + React Admin으로 멀티 클라이언트 대응</li>
+            <li>· ADR, ERD, API Spec 등 문서 중심의 협업 구조 구축</li>
+          </ul>
+          <div class="link-list">
+            <a href="https://jayuro-app.pages.dev/" target="_blank" rel="noopener" class="text-link">
+              사용자 Web 앱 ↗
+            </a>
+            <a href="https://jayuro-admin.pages.dev/" target="_blank" rel="noopener" class="text-link">
+              Admin 대시보드 ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="card archive-card">
+          <div class="archive-heading">
+            <h3>
+              Shop Mate · 영수증 관리 서버리스 웹앱
+            </h3>
+            <span class="badge">
+              OCR · Data Pipeline
+            </span>
+          </div>
+          <div class="chips">
+            <span class="chip">OCR</span>
+            <span class="chip">Data Pipeline</span>
+            <span class="chip">Cloudflare Workers</span>
+            <span class="chip">Edge</span>
+          </div>
+          <p>
+            영수증 이미지를 업로드하면, 클라이언트 OCR과 서버 파싱으로 구조화된 지출 데이터로 변환하는 웹앱입니다.
+          </p>
+          <ul>
+            <li>· Tesseract.js 기반 클라이언트 OCR + Cloudflare Workers API</li>
+            <li>· 이마트/트레이더스 등 다양한 영수증 포맷 파서 설계</li>
+            <li>· D1 + R2 기반 완전 서버리스 데이터 파이프라인 구축</li>
+          </ul>
+          <a href="https://shop.yetimates.com/" target="_blank" rel="noopener" class="text-link">
+            사이트 열기 ↗
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONFIRM: 경력 사항 대표 확인 필요 -->
+    <section class="section" id="career" aria-labelledby="career-title">
+      <div class="section-heading">
+        <p class="eyebrow">ENGINEERING SYSTEMS</p>
+        <h2 id="career-title">현업에서 직접 설계·운영해 본 핵심 시스템들</h2>
+        <p>
+          사이드 프로젝트 외에도, 실제 서비스 환경에서
+          <strong>대규모 트래픽과 인프라를 다뤄본 경험</strong>을
+          짧게 정리했습니다. "어디까지 맡길 수 있는 사람인지"를
+          시스템 관점에서 보여주고자 했습니다.
+        </p>
+      </div>
+      <div class="grid grid-two">
+        <article class="card archive-card">
+          <div>
+            <div class="archive-heading">
+              <h3>
+                Cyworld Reboot · 소셜 네트워크 백엔드
+              </h3>
+              <span class="badge">
+                FXGear · 2021–2023
+              </span>
+            </div>
+            <div class="chips">
+              <span class="chip">High-Traffic</span>
+              <span class="chip">Spring Boot</span>
+              <span class="chip">JPA</span>
+              <span class="chip">Kafka</span>
+              <span class="chip">CI/CD</span>
+            </div>
+            <p>
+              싸이월드 리부트 프로젝트의 백엔드 파트로 합류해,
+              회원·인증·결제·도토리·발송 등의 코어 도메인과 인프라를 설계·운영했습니다.
             </p>
 
-            <div class="grid gap-3 text-[13px] text-gray-700">
+            <dl>
               <div>
-                <p class="font-semibold text-brand-900 mb-1">제가 맡은 역할</p>
-                <ul class="list-disc list-inside space-y-1">
-                  <li>서비스 기획 · 브랜드 톤 정의 · UX 플로우 설계</li>
-                  <li>Cloudflare Workers + D1 기반 서버리스 백엔드 개발</li>
-                  <li>React + MUI 기반 프론트엔드 및 인터랙션 구현</li>
-                  <li>실험 설계(가설·지표) 및 Instagram 광고를 통한 트래픽 유입 · 분석</li>
-                </ul>
+                <dt>역할</dt>
+                <dd>백엔드 개발자 → 파트 리더</dd>
               </div>
               <div>
-                <p class="font-semibold text-brand-900 mb-1">핵심 기능</p>
-                <ul class="list-disc list-inside space-y-1">
-                  <li>30일 감정 회복 챌린지 & 실천 기록 캘린더</li>
-                  <li>감정 상태(행복/슬픔/화남/불안/보통) 기반 AI 상담</li>
-                  <li>30일 후의 나에게 보내는 Timefold 편지(클라이언트 암호화)</li>
-                  <li>로그인 없이 사용하는 익명 사용자 구조 + 개인정보 최소 수집</li>
-                </ul>
+                <dt>Stack</dt>
+                <dd>Spring Boot · JPA · MySQL · Kafka · Jenkins</dd>
               </div>
-            </div>
-          </div>
-
-          <!-- Right: Snapshot & Stack -->
-          <div class="border border-dashed border-gray-200 rounded-xl p-4 space-y-4 bg-[#fafafa]">
-            <div>
-              <p class="text-[11px] font-medium tracking-[0.2em] uppercase text-gray-500 mb-1.5">
-                Tech Snapshot
-              </p>
-              <div class="flex flex-wrap gap-2 text-[11px]">
-                <span class="px-2.5 py-1 rounded-full bg-white border border-gray-200">Cloudflare Workers · D1</span>
-                <span class="px-2.5 py-1 rounded-full bg-white border border-gray-200">React · MUI</span>
-                <span class="px-2.5 py-1 rounded-full bg-white border border-gray-200">OpenAI API</span>
-                <span class="px-2.5 py-1 rounded-full bg-white border border-gray-200">Serverless / Edge</span>
+              <div>
+                <dt>규모</dt>
+                <dd>회원 500만명, 푸시 200만건/6시간 처리</dd>
               </div>
-            </div>
+            </dl>
 
-            <div class="border-t border-gray-200 pt-3">
-              <p class="text-[11px] font-medium tracking-[0.2em] uppercase text-gray-500 mb-1.5">
-                실험 기반 개선
-              </p>
-              <ul class="space-y-1.5 text-[13px] text-gray-700">
-                <li>· Retention v1/ v2 실험으로 Day1/Day7 잔존 구조 검증</li>
-                <li>· 실패 실험을 기반으로 v3에서 "보상·UX·리마인더" 루프 재설계</li>
-                <li>· PM 관점에서 가설 → 실험 → 지표 → 인사이트까지 전 주기 수행</li>
-              </ul>
-            </div>
-
-            <div class="pt-1">
-              <a
-                href="#experiments"
-                class="inline-flex items-center gap-1 text-[12px] text-brand-800 hover:underline"
-              >
-                단단이 실험 기록 보기
-                <span class="text-xs">↓</span>
-              </a>
-            </div>
+            <ul>
+              <li>· 인증/회원/결제/도토리/발송 등 <span class="emphasis">핵심 도메인 모듈 설계·구현</span></li>
+              <li>· CI/CD 파이프라인, APM 연동 등 <span class="emphasis">운영 편의 인프라</span> 구축</li>
+              <li>· 파트 리더로서 일정·이슈 관리 및 코드리뷰/도메인 리뷰 문화 정착</li>
+            </ul>
           </div>
-        </div>
-      </section>
+        </article>
 
-      <!-- Experiments -->
-      <section id="experiments" class="space-y-5">
-        <div class="flex items-center justify-between gap-4">
+        <article class="card archive-card">
           <div>
-            <p class="text-[11px] font-medium tracking-[0.22em] uppercase text-gray-500 mb-1">
-              Experiments
+            <div class="archive-heading">
+              <h3>
+                AI Platform Suite · DataLake · Edge · MLOps
+              </h3>
+              <span class="badge">
+                지어소프트 · 엔키스 · 2020–2021
+              </span>
+            </div>
+            <div class="chips">
+              <span class="chip">Kubernetes</span>
+              <span class="chip">DataLake</span>
+              <span class="chip">Edge AI</span>
+              <span class="chip">Kafka</span>
+              <span class="chip">Triton</span>
+            </div>
+            <p>
+              자율주행·이미지·센서 데이터를 수집·저장·학습·추론까지 연결하는
+              AI 플랫폼 전반을 설계·구현한 경험입니다.
             </p>
-            <h2 class="text-xl md:text-2xl font-semibold tracking-tight">
-              실험으로 만드는 비즈니스 · Dandani Experiment v1–v3
-            </h2>
+
+            <dl>
+              <div>
+                <dt>역할</dt>
+                <dd>플랫폼 엔지니어 · 설계/개발 리드</dd>
+              </div>
+              <div>
+                <dt>Stack</dt>
+                <dd>Kubernetes · Kafka · MongoDB · PostgreSQL · Triton</dd>
+              </div>
+              <div>
+                <dt>범위</dt>
+                <dd>DataLake · Edge AI · MLOps · 인프라 클러스터</dd>
+              </div>
+            </dl>
+
+            <ul>
+              <li>· Spring Boot + Vue 기반 <span class="emphasis">DataLake 관리 서비스</span> 개발</li>
+              <li>· K8s + Rook-Ceph + Kafka 기반 <span class="emphasis">고가용 데이터 파이프라인</span> 구성</li>
+              <li>· Triton 기반 추론 환경과 Edge(K3s, Jetson) 운영 구조 설계</li>
+            </ul>
           </div>
-        </div>
+        </article>
 
-        <div class="grid gap-4 md:grid-cols-3">
-          <!-- v1 -->
-          <article class="bg-white border border-gray-200 rounded-2xl p-4 md:p-5 shadow-sm flex flex-col">
-            <div class="flex items-center justify-between mb-3">
-              <span class="px-2.5 py-1 rounded-full bg-brand-900 text-white text-[11px] tracking-[0.18em] uppercase">
-                v1 · 완료
-              </span>
-              <span class="text-[11px] text-gray-500">2025.09 ~ 10</span>
-            </div>
-            <h3 class="text-sm font-semibold mb-2">
-              Daily Challenge 기반 리텐션 실험
-            </h3>
-            <p class="text-[13px] text-gray-700 leading-relaxed mb-3">
-              "작은 실천 → 기록 → 감정 변화" 루프가 자연스러운 재방문을 만들 수 있는지 검증한 첫 실험입니다.
-            </p>
-            <ul class="text-[12px] text-gray-700 space-y-1.5 flex-1">
-              <li>· DAU 최고 53 → 빠른 하락</li>
-              <li>· Day1 / Day7 / Day30 핵심 지표 모두 미달</li>
-              <li>· 결론: "루틴 서비스가 아니라 1일 체험 서비스"였음</li>
-            </ul>
-            <p class="mt-3 text-[12px] text-brand-800 font-medium">
-              ❯ 리텐션을 위해선 <strong>"루프와 보상 설계"</strong>가 필요하다는 인사이트 확보
-            </p>
-          </article>
-
-          <!-- v2 -->
-          <article class="bg-white border border-gray-200 rounded-2xl p-4 md:p-5 shadow-sm flex flex-col">
-            <div class="flex items-center justify-between mb-3">
-              <span class="px-2.5 py-1 rounded-full bg-accent-600 text-white text-[11px] tracking-[0.18em] uppercase">
-                v2 · 실패에서 배운 실험
-              </span>
-              <span class="text-[11px] text-gray-500">2025.11</span>
-            </div>
-            <h3 class="text-sm font-semibold mb-2">
-              7-Day Recovery Loop · 광고 퍼널 실험
-            </h3>
-            <p class="text-[13px] text-gray-700 leading-relaxed mb-3">
-              "공감하는 짧은 실천을 직접 선택하면 행동과 잔존으로 이어진다"는 가설을 검증한 실험입니다.
-            </p>
-            <ul class="text-[12px] text-gray-700 space-y-1.5 flex-1">
-              <li>· Instagram CTR 5.03% (광고 퍼포먼스 매우 우수)</li>
-              <li>· 하지만 챌린지 선택/실천/재방문 지표는 모두 목표 미달</li>
-              <li>· 실천 후 보상, 리마인더, 의미감이 부족했다는 원인 도출</li>
-            </ul>
-            <p class="mt-3 text-[12px] text-brand-800 font-medium">
-              ❯ "공감만으로는 행동이 일어나지 않는다"는 핵심 교훈 확보
-            </p>
-          </article>
-
-          <!-- v3 -->
-          <article class="bg-white border border-dashed border-accent-300 rounded-2xl p-4 md:p-5 flex flex-col bg-accent-50/40">
-            <div class="flex items-center justify-between mb-3">
-              <span class="px-2.5 py-1 rounded-full bg-white text-accent-700 border border-accent-300 text-[11px] tracking-[0.18em] uppercase">
-                v3 · 진행 예정
-              </span>
-              <span class="text-[11px] text-gray-500">2025.12 ~</span>
-            </div>
-            <h3 class="text-sm font-semibold mb-2">
-              UX & 감정적 보상 구조 검증 실험
-            </h3>
-            <p class="text-[13px] text-gray-700 leading-relaxed mb-3">
-              정제된 UI/UX와 감정적 보상 구조가 실천 완료율과 재방문율을 얼마나 끌어올릴 수 있는지 검증합니다.
-            </p>
-            <ul class="text-[12px] text-gray-700 space-y-1.5 flex-1">
-              <li>· Self-dogfooding으로 UX 개선 효과 정성 검증 완료</li>
-              <li>· 목표: Day2 Retention ≥ 10%, Day3 ≥ 8%</li>
-              <li>· 실험 실패 시 v4(리마인더·습관 루프)로 즉시 전환 계획 포함</li>
-            </ul>
-            <p class="mt-3 text-[12px] text-accent-700 font-medium">
-              ❯ "실험-기록-학습"을 반복하며 비즈니스 코어 루프를 찾아가는 과정입니다.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <!-- Projects -->
-      <section id="projects" class="space-y-6">
-        <div class="flex items-center justify-between gap-4">
+        <article class="card archive-card">
           <div>
-            <p class="text-[11px] font-medium tracking-[0.22em] uppercase text-gray-500 mb-1">
-              Related Projects
+            <div class="archive-heading">
+              <h3>
+                Smart Factory · 실시간 AI 추론 플랫폼
+              </h3>
+              <span class="badge">
+                엠아이큐브솔루션 · 2019–2020
+              </span>
+            </div>
+            <div class="chips">
+              <span class="chip">Streaming</span>
+              <span class="chip">K8s</span>
+              <span class="chip">Django</span>
+              <span class="chip">MongoDB</span>
+              <span class="chip">실시간 처리</span>
+            </div>
+            <p>
+              공장 센서 데이터를 실시간으로 수집·분석하고,
+              이상 징후를 탐지하는 AI 추론 운영 환경을 PoC부터 구축했습니다.
             </p>
-            <h2 class="text-xl md:text-2xl font-semibold tracking-tight">
-              비즈니스를 함께 만들어갈 수 있는 프로젝트들
-            </h2>
+
+            <dl>
+              <div>
+                <dt>역할</dt>
+                <dd>플랫폼 설계 · 백엔드/데이터 파이프라인 개발</dd>
+              </div>
+              <div>
+                <dt>Stack</dt>
+                <dd>Kubernetes · Kafka · Spring Boot · Django · MongoDB</dd>
+              </div>
+              <div>
+                <dt>기능</dt>
+                <dd>센서 수집 · 모델추론 · 알람 · 관리자 웹</dd>
+              </div>
+            </dl>
+
+            <ul>
+              <li>· AI 추론 파이프라인(수집→저장→모델→알람) <span class="emphasis">엔드투엔드 설계</span></li>
+              <li>· Kubernetes + Kafka 기반 <span class="emphasis">MSA 지향 구조</span> 도입</li>
+              <li>· 성능/부하 테스트를 통해 실시간 추론 처리 한계 검증</li>
+            </ul>
           </div>
-        </div>
+        </article>
 
-        <div class="grid gap-6 md:grid-cols-2 auto-rows-fr">
-          <!-- Mindful Motion -->
-          <article class="bg-white border border-gray-200 rounded-2xl p-5 md:p-6 shadow-sm flex flex-col">
-            <div class="mb-3 flex items-center justify-between gap-3">
-              <h3 class="text-sm font-semibold">
-                Mindful Motion · 프리미엄 요가 스튜디오 웹사이트
-              </h3>
-              <span class="text-[11px] px-2 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">
-                Branding · 예약
-              </span>
-            </div>
-            <!-- TAG PILLS -->
-            <div class="flex flex-wrap gap-1.5 mb-2">
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Branding</span>
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">예약</span>
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Tailwind</span>
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">UI/UX</span>
-            </div>
-            <p class="text-[13px] text-gray-700 leading-relaxed mb-3">
-              오프라인 요가 스튜디오의 브랜드 이미지를 온라인으로 옮기고, 예약/문의까지 한 번에 연결되는
-              브랜딩 웹사이트를 설계했습니다.
-            </p>
-            <ul class="text-[12px] text-gray-700 space-y-1 mb-3 flex-1">
-              <li>· Tailwind 기반 디자인 시스템 · 반응형 웹 구현</li>
-              <li>· 예약 폼 → Discord Webhook 연동으로 실시간 알림</li>
-              <li>· 향후 다른 오프라인 비즈니스에도 재사용 가능한 템플릿 구조</li>
-            </ul>
-            <a href="https://yoga-class.yetimates.com/" target="_blank" class="text-[12px] text-brand-800 hover:underline">
-              사이트 열기 ↗
-            </a>
-          </article>
-
-          <!-- Church site -->
-          <article class="bg-white border border-gray-200 rounded-2xl p-5 md:p-6 shadow-sm flex flex-col">
-            <div class="mb-3 flex items-center justify-between gap-3">
-              <h3 class="text-sm font-semibold">
-                Church Site · 교회 커뮤니티 웹사이트
-              </h3>
-              <span class="text-[11px] px-2 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">
-                커뮤니티 · 정보 구조
-              </span>
-            </div>
-            <!-- TAG PILLS -->
-            <div class="flex flex-wrap gap-1.5 mb-2">
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">커뮤니티</span>
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">정보 구조 설계</span>
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Cloudflare Pages</span>
-            </div>
-            <p class="text-[13px] text-gray-700 leading-relaxed mb-3">
-              다양한 연령대가 사용하는 교회 웹사이트를, "정보 접근성을 최우선"으로 보는 관점에서 설계했습니다.
-            </p>
-            <ul class="text-[12px] text-gray-700 space-y-1 mb-3 flex-1">
-              <li>· 예배 시간, 설교 아카이브, 공지, 새가족 등록 플로우 설계</li>
-              <li>· 고연령층도 읽기 쉬운 타이포/레이아웃 적용</li>
-              <li>· Cloudflare Pages 기반 정적 배포 · 빠른 로딩 속도</li>
-            </ul>
-            <a href="https://church-site-sample.yetimates.com/" target="_blank" class="text-[12px] text-brand-800 hover:underline">
-              사이트 열기 ↗
-            </a>
-          </article>
-
-          <!-- JAYURO -->
-          <article class="bg-white border border-gray-200 rounded-2xl p-5 md:p-6 shadow-sm flex flex-col">
-            <div class="mb-3 flex items-center justify-between gap-3">
-              <h3 class="text-sm font-semibold">
-                JAYURO · 교육/강사 매칭 플랫폼(MVP)
-              </h3>
-              <span class="text-[11px] px-2 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">
-                Serverless · Matching
-              </span>
-            </div>
-            <!-- TAG PILLS -->
-            <div class="flex flex-wrap gap-1.5 mb-2">
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Serverless</span>
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Matching</span>
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">BFF</span>
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Flutter Web/App</span>
-            </div>
-            <p class="text-[13px] text-gray-700 leading-relaxed mb-3">
-              유학·입시·이민 아카데미를 연결하는 교육 매칭 플랫폼으로, MAU 100k를 목표로 한 엣지 기반 아키텍처를 설계했습니다.
-            </p>
-            <ul class="text-[12px] text-gray-700 space-y-1 mb-3 flex-1">
-              <li>· Cloudflare Workers + RDS MySQL + Hyperdrive 기반 BFF 설계</li>
-              <li>· Flutter Web/App + React Admin으로 멀티 클라이언트 대응</li>
-              <li>· ADR, ERD, API Spec 등 문서 중심의 협업 구조 구축</li>
-            </ul>
-            <div class="space-y-1 text-[12px]">
-              <a href="https://jayuro-app.pages.dev/" target="_blank" class="block text-brand-800 hover:underline">
-                사용자 Web 앱 ↗
-              </a>
-              <a href="https://jayuro-admin.pages.dev/" target="_blank" class="block text-brand-800 hover:underline">
-                Admin 대시보드 ↗
-              </a>
-            </div>
-          </article>
-
-          <!-- Shop Mate -->
-          <article class="bg-white border border-gray-200 rounded-2xl p-5 md:p-6 shadow-sm flex flex-col">
-            <div class="mb-3 flex items-center justify-between gap-3">
-              <h3 class="text-sm font-semibold">
-                Shop Mate · 영수증 관리 서버리스 웹앱
-              </h3>
-              <span class="text-[11px] px-2 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">
-                OCR · Data Pipeline
-              </span>
-            </div>
-            <!-- TAG PILLS -->
-            <div class="flex flex-wrap gap-1.5 mb-2">
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">OCR</span>
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Data Pipeline</span>
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Cloudflare Workers</span>
-              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Edge</span>
-            </div>
-            <p class="text-[13px] text-gray-700 leading-relaxed mb-3">
-              영수증 이미지를 업로드하면, 클라이언트 OCR과 서버 파싱으로 구조화된 지출 데이터로 변환하는 웹앱입니다.
-            </p>
-            <ul class="text-[12px] text-gray-700 space-y-1 mb-3 flex-1">
-              <li>· Tesseract.js 기반 클라이언트 OCR + Cloudflare Workers API</li>
-              <li>· 이마트/트레이더스 등 다양한 영수증 포맷 파서 설계</li>
-              <li>· D1 + R2 기반 완전 서버리스 데이터 파이프라인 구축</li>
-            </ul>
-            <a href="https://shop.yetimates.com/" target="_blank" class="text-[12px] text-brand-800 hover:underline">
-              사이트 열기 ↗
-            </a>
-          </article>
-        </div>
-      </section>
-
-      <!-- Engineering Systems -->
-      <section class="space-y-6 mt-16">
-        <div class="flex items-baseline justify-between gap-4">
+        <article class="card archive-card">
           <div>
-            <p class="text-[11px] font-medium tracking-[0.22em] uppercase text-gray-500 mb-1">
-              ENGINEERING SYSTEMS
+            <div class="archive-heading">
+              <h3>
+                Marketing &amp; Messaging · 고트래픽 플랫폼
+              </h3>
+              <span class="badge">
+                인라이플 · 2018–2019
+              </span>
+            </div>
+            <div class="chips">
+              <span class="chip">L4/L7</span>
+              <span class="chip">Redis</span>
+              <span class="chip">MariaDB</span>
+              <span class="chip">ELK</span>
+              <span class="chip">Zabbix</span>
+            </div>
+            <p>
+              L4/L7, Redis, Chat, Push, MariaDB 기반으로
+              다수의 앱·웹을 동시에 지원하는 마케팅 플랫폼을 설계·운영했습니다.
             </p>
-            <h2 class="text-xl md:text-2xl font-semibold tracking-tight">
-              현업에서 직접 설계·운영해 본 핵심 시스템들
-            </h2>
+
+            <dl>
+              <div>
+                <dt>역할</dt>
+                <dd>서버 파트장 · 시스템 아키텍트</dd>
+              </div>
+              <div>
+                <dt>Stack</dt>
+                <dd>Spring Boot · Redis · MariaDB · ELK · Zabbix</dd>
+              </div>
+              <div>
+                <dt>포커스</dt>
+                <dd>Failover · Scale-out · 모니터링 · CI/CD</dd>
+              </div>
+            </dl>
+
+            <ul>
+              <li>· L4/L7 + Redis + API 서버 구조로 <span class="emphasis">고가용 아키텍처</span> 설계</li>
+              <li>· Zabbix + ELK로 서버·JVM·API 성능 모니터링 환경 도입</li>
+              <li>· Jenkins + Git-flow 도입으로 배포 자동화 및 팀 개발 프로세스 개선</li>
+            </ul>
           </div>
-          <p class="hidden md:block text-xs text-gray-500 max-w-xs leading-relaxed">
-            사이드 프로젝트 외에도, 실제 서비스 환경에서
-            <span class="font-semibold">대규모 트래픽과 인프라를 다뤄본 경험</span>을
-            짧게 정리했습니다. "어디까지 맡길 수 있는 사람인지"를
-            시스템 관점에서 보여주고자 했습니다.
-          </p>
-        </div>
-      
-        <div class="grid gap-6 md:grid-cols-2 auto-rows-fr">
-          <!-- Card 1: Cyworld Reboot Backend -->
-          <article class="bg-white border border-gray-200 rounded-2xl p-5 md:p-6 shadow-sm flex flex-col">
-            <div>
-              <div class="flex items-center justify-between mb-2">
-                <h3 class="text-sm font-semibold text-gray-900">
-                  Cyworld Reboot · 소셜 네트워크 백엔드
-                </h3>
-                <span
-                  class="inline-flex items-center rounded-full border border-gray-200 px-3 py-1 text-[10px] uppercase tracking-[0.18em] text-gray-600">
-                  FXGear · 2021–2023
-                </span>
-              </div>
-              <!-- TAG PILLS -->
-              <div class="flex flex-wrap gap-1.5 mb-2">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">High-Traffic</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Spring Boot</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">JPA</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Kafka</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">CI/CD</span>
-              </div>
-              <p class="text-xs text-gray-600 mb-3">
-                싸이월드 리부트 프로젝트의 백엔드 파트로 합류해,
-                회원·인증·결제·도토리·발송 등의 코어 도메인과 인프라를 설계·운영했습니다.
-              </p>
-      
-              <dl class="text-[11px] text-gray-700 space-y-1.5 mb-3">
-                <div class="flex gap-2">
-                  <dt class="w-16 text-gray-400">역할</dt>
-                  <dd>백엔드 개발자 → 파트 리더</dd>
-                </div>
-                <div class="flex gap-2">
-                  <dt class="w-16 text-gray-400">Stack</dt>
-                  <dd>Spring Boot · JPA · MySQL · Kafka · Jenkins</dd>
-                </div>
-                <div class="flex gap-2">
-                  <dt class="w-16 text-gray-400">규모</dt>
-                  <dd>회원 500만명, 푸시 200만건/6시간 처리</dd>
-                </div>
-              </dl>
-      
-              <ul class="text-[11px] text-gray-700 space-y-1.5">
-                <li>· 인증/회원/결제/도토리/발송 등 <span class="font-semibold">핵심 도메인 모듈 설계·구현</span></li>
-                <li>· CI/CD 파이프라인, APM 연동 등 <span class="font-semibold">운영 편의 인프라</span> 구축</li>
-                <li>· 파트 리더로서 일정·이슈 관리 및 코드리뷰/도메인 리뷰 문화 정착</li>
-              </ul>
-            </div>
-          </article>
-      
-          <!-- Card 2: AI Platform & DataLake -->
-          <article class="bg-white border border-gray-200 rounded-2xl p-5 md:p-6 shadow-sm flex flex-col">
-            <div>
-              <div class="flex items-center justify-between mb-2">
-                <h3 class="text-sm font-semibold text-gray-900">
-                  AI Platform Suite · DataLake · Edge · MLOps
-                </h3>
-                <span
-                  class="inline-flex items-center rounded-full border border-gray-200 px-3 py-1 text-[10px] uppercase tracking-[0.18em] text-gray-600">
-                  지어소프트 · 엔키스 · 2020–2021
-                </span>
-              </div>
-              <!-- TAG PILLS -->
-              <div class="flex flex-wrap gap-1.5 mb-2">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Kubernetes</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">DataLake</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Edge AI</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Kafka</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Triton</span>
-              </div>
-              <p class="text-xs text-gray-600 mb-3">
-                자율주행·이미지·센서 데이터를 수집·저장·학습·추론까지 연결하는
-                AI 플랫폼 전반을 설계·구현한 경험입니다.
-              </p>
-      
-              <dl class="text-[11px] text-gray-700 space-y-1.5 mb-3">
-                <div class="flex gap-2">
-                  <dt class="w-16 text-gray-400">역할</dt>
-                  <dd>플랫폼 엔지니어 · 설계/개발 리드</dd>
-                </div>
-                <div class="flex gap-2">
-                  <dt class="w-16 text-gray-400">Stack</dt>
-                  <dd>Kubernetes · Kafka · MongoDB · PostgreSQL · Triton</dd>
-                </div>
-                <div class="flex gap-2">
-                  <dt class="w-16 text-gray-400">범위</dt>
-                  <dd>DataLake · Edge AI · MLOps · 인프라 클러스터</dd>
-                </div>
-              </dl>
-      
-              <ul class="text-[11px] text-gray-700 space-y-1.5">
-                <li>· Spring Boot + Vue 기반 <span class="font-semibold">DataLake 관리 서비스</span> 개발</li>
-                <li>· K8s + Rook-Ceph + Kafka 기반 <span class="font-semibold">고가용 데이터 파이프라인</span> 구성</li>
-                <li>· Triton 기반 추론 환경과 Edge(K3s, Jetson) 운영 구조 설계</li>
-              </ul>
-            </div>
-          </article>
-      
-          <!-- Card 3: Realtime AI Factory Platform -->
-          <article class="bg-white border border-gray-200 rounded-2xl p-5 md:p-6 shadow-sm flex flex-col">
-            <div>
-              <div class="flex items-center justify-between mb-2">
-                <h3 class="text-sm font-semibold text-gray-900">
-                  Smart Factory · 실시간 AI 추론 플랫폼
-                </h3>
-                <span
-                  class="inline-flex items-center rounded-full border border-gray-200 px-3 py-1 text-[10px] uppercase tracking-[0.18em] text-gray-600">
-                  엠아이큐브솔루션 · 2019–2020
-                </span>
-              </div>
-              <!-- TAG PILLS -->
-              <div class="flex flex-wrap gap-1.5 mb-2">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Streaming</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">K8s</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Django</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">MongoDB</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">실시간 처리</span>
-              </div>
-              <p class="text-xs text-gray-600 mb-3">
-                공장 센서 데이터를 실시간으로 수집·분석하고,
-                이상 징후를 탐지하는 AI 추론 운영 환경을 PoC부터 구축했습니다.
-              </p>
-      
-              <dl class="text-[11px] text-gray-700 space-y-1.5 mb-3">
-                <div class="flex gap-2">
-                  <dt class="w-16 text-gray-400">역할</dt>
-                  <dd>플랫폼 설계 · 백엔드/데이터 파이프라인 개발</dd>
-                </div>
-                <div class="flex gap-2">
-                  <dt class="w-16 text-gray-400">Stack</dt>
-                  <dd>Kubernetes · Kafka · Spring Boot · Django · MongoDB</dd>
-                </div>
-                <div class="flex gap-2">
-                  <dt class="w-16 text-gray-400">기능</dt>
-                  <dd>센서 수집 · 모델추론 · 알람 · 관리자 웹</dd>
-                </div>
-              </dl>
-      
-              <ul class="text-[11px] text-gray-700 space-y-1.5">
-                <li>· AI 추론 파이프라인(수집→저장→모델→알람) <span class="font-semibold">엔드투엔드 설계</span></li>
-                <li>· Kubernetes + Kafka 기반 <span class="font-semibold">MSA 지향 구조</span> 도입</li>
-                <li>· 성능/부하 테스트를 통해 실시간 추론 처리 한계 검증</li>
-              </ul>
-            </div>
-          </article>
-      
-          <!-- Card 4: High-traffic Marketing & Push Platform -->
-          <article class="bg-white border border-gray-200 rounded-2xl p-5 md:p-6 shadow-sm flex flex-col">
-            <div>
-              <div class="flex items-center justify-between mb-2">
-                <h3 class="text-sm font-semibold text-gray-900">
-                  Marketing & Messaging · 고트래픽 플랫폼
-                </h3>
-                <span
-                  class="inline-flex items-center rounded-full border border-gray-200 px-3 py-1 text-[10px] uppercase tracking-[0.18em] text-gray-600">
-                  인라이플 · 2018–2019
-                </span>
-              </div>
-              <!-- TAG PILLS -->
-              <div class="flex flex-wrap gap-1.5 mb-2">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">L4/L7</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Redis</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">MariaDB</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">ELK</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[11px]">Zabbix</span>
-              </div>
-              <p class="text-xs text-gray-600 mb-3">
-                L4/L7, Redis, Chat, Push, MariaDB 기반으로
-                다수의 앱·웹을 동시에 지원하는 마케팅 플랫폼을 설계·운영했습니다.
-              </p>
-      
-              <dl class="text-[11px] text-gray-700 space-y-1.5 mb-3">
-                <div class="flex gap-2">
-                  <dt class="w-16 text-gray-400">역할</dt>
-                  <dd>서버 파트장 · 시스템 아키텍트</dd>
-                </div>
-                <div class="flex gap-2">
-                  <dt class="w-16 text-gray-400">Stack</dt>
-                  <dd>Spring Boot · Redis · MariaDB · ELK · Zabbix</dd>
-                </div>
-                <div class="flex gap-2">
-                  <dt class="w-16 text-gray-400">포커스</dt>
-                  <dd>Failover · Scale-out · 모니터링 · CI/CD</dd>
-                </div>
-              </dl>
-      
-              <ul class="text-[11px] text-gray-700 space-y-1.5">
-                <li>· L4/L7 + Redis + API 서버 구조로 <span class="font-semibold">고가용 아키텍처</span> 설계</li>
-                <li>· Zabbix + ELK로 서버·JVM·API 성능 모니터링 환경 도입</li>
-                <li>· Jenkins + Git-flow 도입으로 배포 자동화 및 팀 개발 프로세스 개선</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </section>
-      
-    </div>
+        </article>
+      </div>
+    </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="border-t border-gray-200 bg-white">
-    <div class="max-w-6xl mx-auto px-5 md:px-6 py-6 text-[11px] text-gray-500 flex flex-col md:flex-row justify-between gap-2">
+  <footer class="site-footer">
+    <div class="container footer-inner">
       <span>© {{ 'now' | date: '%Y' }} Hosung Hwang. All rights reserved.</span>
-      <span>Designed & built with Tailwind CSS.</span>
+      <span>Static HTML &amp; CSS.</span>
     </div>
   </footer>
-
-</div>
 </body>
 </html>
+{:/nomarkdown}
