@@ -779,3 +779,45 @@ mark {
     gap: 0.25rem 1.5rem;
   }
 }
+
+/* How I work */
+.work-method h3, .sub-title { margin: 0 0 0.5rem; }
+
+.work-method > p, .work-method > .flow { margin-bottom: 0; }
+
+.flow {
+  display: grid;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flow li {
+  position: relative;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--subtle);
+}
+
+.flow li + li::before {
+  content: "↓";
+  position: absolute;
+  top: -1.35rem;
+  left: 1rem;
+  line-height: 1.2;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.flow strong, .flow span { display: block; }
+.flow span { color: var(--muted); font-size: 0.875rem; }
+
+.section-heading.sub { margin-top: clamp(2rem, 5vw, 3rem); }
+.section-heading.sub p:last-child { max-width: 46rem; }
+
+@media (min-width: 48rem) {
+  .flow { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; }
+  .flow li + li::before { content: "→"; top: 50%; left: -1.45rem; transform: translateY(-50%); }
+}

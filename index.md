@@ -360,10 +360,56 @@ description: "문제 정의부터 실험·제품화·운영까지 직접 맡는 
     <section class="section" id="how" aria-labelledby="how-title">
       <div class="section-heading">
         <p class="eyebrow">How I work</p>
-        <h2 id="how-title">AI 에이전트 팀과 함께 운영하는 1인 스튜디오</h2>
+        <h2 id="how-title">AI 에이전트 팀과 로컬 AI 스튜디오로 운영하는 1인 스튜디오</h2>
       </div>
       <div class="card work-method">
-        <p>yetimates는 제가 혼자 운영하는 스튜디오지만, 기획·기술·출시·운영으로 역할을 나눈 AI 에이전트 팀과 함께 일합니다. 방향과 우선순위, 스토어 제출·배포·공개처럼 되돌리기 어려운 결정은 제가 승인합니다. 에이전트는 구현·검증·점검을 맡고 결과를 문서와 테스트로 남깁니다. 배포 대장과 마감 일정을 문서로 관리하고, “수집 데이터 없음”과 같은 앱별 개인정보·데이터 약속을 코드 변경 후에도 지킬 수 있도록 검증합니다.</p>
+        <h3>에이전트 팀</h3>
+        <p>yetimates는 제가 혼자 운영하는 스튜디오지만, 기획·기술·출시·운영으로 역할을 나눈 AI 에이전트 팀과 함께 일합니다. 방향과 우선순위, 스토어 제출·배포·공개처럼 되돌리기 어려운 결정은 제가 승인합니다. 에이전트는 구현·검증·점검을 맡고 결과를 문서와 테스트로 남깁니다. “수집 데이터 없음”과 같은 앱별 개인정보·데이터 약속도 코드 변경 후에 지킬 수 있도록 검증합니다.</p>
+        <ol class="flow" aria-label="일하는 흐름">
+          <li><strong>사람 승인</strong><span>방향·우선순위, 제출·배포·공개</span></li>
+          <li><strong>에이전트 팀</strong><span>구현·검증·점검</span></li>
+          <li><strong>기록</strong><span>배포 대장·마감 대장·테스트</span></li>
+        </ol>
+        <p><strong>역할</strong> · 기술 총괄 · 서비스 사업 · 게임 기획 · 게임 출시 · 제품 담당 · 운영·관리 · 세무·법무 조사</p>
+        <p>모든 팀이 같은 문서를 기준으로 움직입니다. 배포 대장(앱·채널·버전별 상태), 마감일·리스크 대장, 제품 단계표(집중·유지·동결·종료), 검토 문서 폴더를 저장소 밖 공용 폴더에 두고, 끝난 작업은 각 저장소의 main에 올립니다.</p>
+      </div>
+
+      <div class="section-heading sub">
+        <p class="eyebrow">Local AI Studio</p>
+        <h3 class="sub-title">Mac Studio에서 돌리는 로컬 AI 플랫폼</h3>
+        <p>음성 전사, 이미지·영상 생성, 도구 실행 에이전트, 이를 한 화면에서 보는 관제 대시보드를 하나의 모노레포(AI Platform Suite)로 묶어 Apple Silicon Mac Studio(M2 Max, 64GB)에서 직접 운영하며 모델을 비교·실험합니다.</p>
+      </div>
+      <div class="grid grid-three">
+        <article class="card compact-card">
+          <h3>STT · 음성 전사와 정확도 평가</h3>
+          <p>서버 없이 직접 실행하는 CLI입니다. 음성 구간 검출 → 전사 → 화자 분리를 거쳐 JSON·Markdown·SRT·VTT로 내보내고, 전사 정확도(CER·DER)를 평가하는 명령을 함께 제공합니다. Apple Silicon의 Metal 가속을 씁니다.</p>
+          <ul class="chips"><li>Python</li><li>Qwen3-ASR</li><li>FunASR</li><li>MPS</li></ul>
+        </article>
+        <article class="card compact-card">
+          <h3>GenAI · 이미지·영상 생성 파이프라인</h3>
+          <p>ComfyUI 기반 이미지 생성(FLUX, SDXL)과 Wan2.1 14B 4-step 기반 480p 영상 생성을 로컬에서 돌립니다. 모델별 결과를 같은 프롬프트로 비교한 실험 리포트를 남깁니다.</p>
+          <ul class="chips"><li>ComfyUI</li><li>FLUX</li><li>Wan2.1</li><li>PyTorch MPS</li><li>MLX</li></ul>
+        </article>
+        <article class="card compact-card">
+          <h3>Agent · 로컬 도구 실행 에이전트</h3>
+          <p>Ollama로 띄운 Qwen3.8 27B 모델이 샌드박스 안에서 도구 7종(파일 탐색, 텍스트 검색, 읽기 전용 Git 검사, SQLite 장기 메모리, 초안 작성 등)을 스스로 호출해 작업합니다.</p>
+          <ul class="chips"><li>Ollama</li><li>Qwen</li><li>SQLite</li></ul>
+        </article>
+        <article class="card compact-card">
+          <h3>Backoffice · 통합 관제 대시보드</h3>
+          <p>STT 검수, 생성 갤러리, ComfyUI 생성기, 로컬 에이전트 모니터링, 상용 LLM 비교, 연구 리포트를 한 웹 UI에서 봅니다. 외부 웹 프레임워크 없이 Python 표준 라이브러리 HTTP 서버와 바닐라 JS로 만들었고, macOS 백그라운드 서비스로 상시 가동합니다.</p>
+          <ul class="chips"><li>Python 3.13</li><li>Vanilla JS</li></ul>
+        </article>
+        <article class="card compact-card">
+          <h3>모델 비교·실험 리포트</h3>
+          <p>로컬 에이전트 하네스 비교, 한글 문구 정확도 같은 실측 결과를 리포트로 남깁니다. 예를 들어 FLUX 3 Klein은 비교한 3개 모델 중 유일하게 한글 문구를 정확히 그렸고, 상용 LLM은 작업 난이도별로 나눠 쓰는 라우팅 가이드(80:15:5)로 정리했습니다.</p>
+          <ul class="chips"><li>실측 리포트</li><li>Value Gate 15문항</li></ul>
+        </article>
+        <article class="card compact-card">
+          <h3>코드 품질</h3>
+          <p>모노레포 전체를 Ruff(린트·포맷), Mypy(타입 검사), Pytest(단위 테스트 45종)로 한 번에 점검하는 스크립트를 두고, 푸시와 PR마다 GitHub Actions CI로 자동 검증합니다.</p>
+          <ul class="chips"><li>Ruff</li><li>Mypy</li><li>Pytest</li><li>GitHub Actions</li></ul>
+        </article>
       </div>
     </section>
 
